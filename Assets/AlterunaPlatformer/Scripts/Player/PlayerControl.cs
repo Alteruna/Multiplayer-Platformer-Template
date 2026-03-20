@@ -1,6 +1,10 @@
-using Alteruna;
+using Alteruna.Multiplayer;
+using Alteruna.Multiplayer.Core.MethodArguments;
+using Alteruna.Multiplayer.Core.PacketProcessing.Reader;
+using Alteruna.Multiplayer.Core.PacketProcessing.Writer;
+using Alteruna.Multiplayer.InputSynchronizable;
 using UnityEngine;
-using Avatar = Alteruna.Avatar;
+using Avatar = Alteruna.Multiplayer.Avatar;
 
 namespace AlterunaPlatfromer
 {
@@ -159,13 +163,13 @@ namespace AlterunaPlatfromer
 			}
 		}
 
-		public override void AssembleData(Writer writer, byte LOD = 100)
+		public override void AssembleData(Writer writer, SerializeInfo info)
 		{
 			// write position as vector2
 			writer.Write(Rigidbody.position);
 		}
 
-		public override void DisassembleData(Reader reader, byte LOD = 100)
+		public override void DisassembleData(Reader reader, UnserializeInfo info)
 		{
 			// read position as vector2
 			Rigidbody.position = reader.ReadVector2();
