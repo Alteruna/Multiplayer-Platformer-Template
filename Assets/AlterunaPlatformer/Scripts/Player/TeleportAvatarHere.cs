@@ -1,5 +1,5 @@
 using UnityEngine;
-using Avatar = Alteruna.Multiplayer.Avatar;
+using Avatar = Alteruna.Multiplayer.Unity.Avatar;
 
 namespace AlterunaPlatfromer
 {

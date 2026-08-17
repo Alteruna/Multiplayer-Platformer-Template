@@ -10,7 +10,7 @@
         "com.unity.inputsystem": "1.7.0",
         "com.unity.nuget.newtonsoft-json": "3.2.1"
       },
-      "hash": "ad01fb7ec1dcc44a4018133cff4389c6b2f9139b"
+      "hash": "d1bfa5a0b6e8cbd3f14eb17c5322741aa0cbbfb7"
     },
     "com.unity.2d.animation": {
       "version": "7.1.1",
@@ -84,6 +84,14 @@
       "depth": 0,
       "source": "builtin",
       "dependencies": {}
+    },
+    "com.unity.asset-store-tools": {
+      "version": "file:com.unity.asset-store-tools",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "3.2.1"
+      }
     },
     "com.unity.burst": {
       "version": "1.8.18",

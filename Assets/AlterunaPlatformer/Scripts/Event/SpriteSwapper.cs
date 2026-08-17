@@ -1,5 +1,5 @@
 using System;
-using Alteruna.Multiplayer;
+using Alteruna.Multiplayer.Unity;
 using UnityEngine;
 using UnityEngine.Events;
 

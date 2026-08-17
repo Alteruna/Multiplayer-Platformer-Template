@@ -1,10 +1,10 @@
-using Alteruna.Multiplayer;
 using Alteruna.Multiplayer.Core.MethodArguments;
 using Alteruna.Multiplayer.Core.PacketProcessing.Reader;
 using Alteruna.Multiplayer.Core.PacketProcessing.Writer;
-using Alteruna.Multiplayer.InputSynchronizable;
+using Alteruna.Multiplayer.Unity;
+using Alteruna.Multiplayer.Unity.InputSynchronizable;
 using UnityEngine;
-using Avatar = Alteruna.Multiplayer.Avatar;
+using Avatar = Alteruna.Multiplayer.Unity.Avatar;
 
 namespace AlterunaPlatfromer
 {

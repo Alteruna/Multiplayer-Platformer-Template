@@ -30,6 +30,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2044531043095906073}
   - {fileID: 1922325195307268065}
@@ -47,11 +48,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3553014267131218925}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -2141718255, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 70c7b1bdd0a94feba5a5f3e28f3e8de1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}
-  IsMe: 0
+  IsPossessor: 0
   IsPossessed: 0
   OnPossessed:
     m_PersistentCalls:
@@ -98,39 +99,19 @@ MonoBehaviour:
   - Name: Min
     NetLOD: 0
     Frequency: -1
-    Pending: 0
-    LastUpdated: 0
-    NeverString: Never
-    RealtimeString: Realtime
   - Name: Low
     NetLOD: 1
     Frequency: 0
-    Pending: 0
-    LastUpdated: 0
-    NeverString: Never
-    RealtimeString: Realtime
   - Name: Mid
     NetLOD: 2
     Frequency: 0
-    Pending: 0
-    LastUpdated: 0
-    NeverString: Never
-    RealtimeString: Realtime
   - Name: High
     NetLOD: 3
     Frequency: 0
-    Pending: 0
-    LastUpdated: 0
-    NeverString: Never
-    RealtimeString: Realtime
   - Name: Max
     NetLOD: 4
     Frequency: 500
-    Pending: 0
-    LastUpdated: 0
-    NeverString: Never
-    RealtimeString: Realtime
-  Input: {fileID: 7264235332399063682}
+  Reliability: 2
   Rigidbody: {fileID: 8969854732225901083}
   Jump: {fileID: 152418083279092991}
   Speed: 5
@@ -147,11 +128,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 3553014267131218925}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -1488051761, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 2632c6ec26e8d424d9f61157d0d4031c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Multiplayer: {fileID: 0}
-  Avatar: {fileID: 3553014267131218926}
   UseLocalInput: 1
   keys: 
   axes: []
@@ -184,6 +164,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.3125, y: -0.95, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3553014267131218927}
   m_RootOrder: 1
@@ -217,6 +198,7 @@ Transform:
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3553014267131218927}
   m_RootOrder: 3
@@ -232,6 +214,7 @@ SpriteRenderer:
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
   m_MotionVectors: 1
   m_LightProbeUsage: 1
   m_ReflectionProbeUsage: 1
@@ -281,7 +264,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 5345021499429954291}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1639771573, guid: 0ae8d181602a00248a82f64a684a1c88, type: 3}
+  m_Script: {fileID: 11500000, guid: 64108ab79b6e8154b87d7dd3a0624493, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   Avatar: {fileID: 3553014267131218926}
@@ -330,6 +313,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.3125, y: -0.95, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3553014267131218927}
   m_RootOrder: 0
@@ -362,6 +346,7 @@ Transform:
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3553014267131218927}
   m_RootOrder: 2
